@@ -1,0 +1,26 @@
+# Air Canvas Pro — Settings
+# Edit this file to customise your experience.
+# Any key matching an AppConfig field will override the default.
+
+# Camera
+camera_index: 0
+
+# Drawing
+default_brush_thickness: 5
+default_eraser_thickness: 50
+smoothing_alpha: 0.4
+moving_avg_window: 5
+
+# UI
+hover_trigger_seconds: 0.8
+hover_cooldown_seconds: 1.0
+
+# AI
+tesseract_path: "C:\\Program Files\\Tesseract-OCR\\tesseract.exe"
+min_recognition_confidence: 0.3
+
+# Performance
+target_fps: 30
+
+# Auto-save
+autosave_interval_seconds: 60.0
